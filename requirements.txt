@@ -1,0 +1,4 @@
+pymongo>=4.6
+chromadb>=0.5
+sentence-transformers>=3.0
+cryptography>=42.0
